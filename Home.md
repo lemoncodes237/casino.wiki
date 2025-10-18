@@ -1,0 +1,1 @@
+Wiki for YJ's Casino and Economy, detailing the rules of each game.
