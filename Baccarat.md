@@ -7,14 +7,14 @@ The score of the player and the banker is the one's digit of the sum of their ca
 After the first two cards are dealt, if either side has an 8 or a 9, it is called a natural and the game ends. Whoever has a higher score wins, and players who bet on the winner are paid out (the payouts will be explained further down).
 
 Otherwise, the player will get one more card if they have a score of 5 or lower. Afterwards, the banker will get one more card according to its own rules:
-> If the player did not get an extra card, the banker will get one more card if they have a score of 5 or lower. 
-> If the player did get an extra card:
-     >> The banker will never get another card if they have a score of 7.
-     >> The banker will get another card with a score of 6 if the player's third card was 6 or 7.
-     >> The banker will get another card with a score of 5 if the player's third card was 4-7.
-     >> The banker will get another card with a score of 4 if the player's third card was 2-7.
-     >> The banker will get another card with a score of 3 if the player's third card was not an 8.
-     >> The banker will always get another card with a score of 2 or below.
+- If the player did not get an extra card, the banker will get one more card if they have a score of 5 or lower. 
+- If the player did get an extra card:
+     - The banker will never get another card if they have a score of 7.
+     - The banker will get another card with a score of 6 if the player's third card was 6 or 7.
+     - The banker will get another card with a score of 5 if the player's third card was 4-7.
+     - The banker will get another card with a score of 4 if the player's third card was 2-7.
+     - The banker will get another card with a score of 3 if the player's third card was not an 8.
+     - The banker will always get another card with a score of 2 or below.
 
 Afterwards, whoever has a higher score wins and the players who bet on the winner are paid out.
 
